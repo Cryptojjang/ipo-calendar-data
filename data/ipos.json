@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "source": "KIND(한국거래소) 공모기업현황, DART 증권신고서 자동 수집",
   "items": [
     {
@@ -467,26 +467,6 @@
       "status": "tentative"
     },
     {
-      "id": "씨아이에스케미칼",
-      "name": "씨아이에스케미칼",
-      "market": "KOSDAQ",
-      "subscriptionStart": "2026-12-10",
-      "subscriptionEnd": "2026-12-11",
-      "refundDate": "2026-12-15",
-      "listingDate": "2026-12-22",
-      "finalPrice": null,
-      "bandLow": 5400,
-      "bandHigh": 6800,
-      "minQty": null,
-      "brokers": [
-        "KB증권"
-      ],
-      "retailShares": 1000000,
-      "totalShares": 4000000,
-      "summary": "기초 화학물질 제조업 · 양극재 원료 소재(탄산리튬, MHP 등) 등",
-      "status": "tentative"
-    },
-    {
       "id": "데스틴파워",
       "name": "데스틴파워",
       "market": null,
@@ -662,6 +642,26 @@
       "retailEstimated": true,
       "totalShares": 1400000,
       "summary": null,
+      "status": "tentative"
+    },
+    {
+      "id": "씨아이에스케미칼",
+      "name": "씨아이에스케미칼",
+      "market": "KOSDAQ",
+      "subscriptionStart": "2027-01-21",
+      "subscriptionEnd": "2027-01-22",
+      "refundDate": "2027-01-26",
+      "listingDate": "2027-02-03",
+      "finalPrice": null,
+      "bandLow": 5000,
+      "bandHigh": 6000,
+      "minQty": null,
+      "brokers": [
+        "KB증권"
+      ],
+      "retailShares": 1000000,
+      "totalShares": 4000000,
+      "summary": "기초 화학물질 제조업 · 양극재 원료 소재(탄산리튬, MHP 등) 등",
       "status": "tentative"
     }
   ]
