@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-03",
   "source": "KIND(한국거래소) 공모기업현황, DART 증권신고서 자동 수집",
   "items": [
     {
@@ -469,23 +469,21 @@
     {
       "id": "데스틴파워",
       "name": "데스틴파워",
-      "market": null,
+      "market": "KOSDAQ",
       "subscriptionStart": "2026-12-11",
       "subscriptionEnd": "2026-12-14",
       "refundDate": "2026-12-16",
-      "listingDate": null,
+      "listingDate": "2026-12-22",
       "finalPrice": null,
       "bandLow": 8000,
-      "bandHigh": null,
+      "bandHigh": 11000,
       "minQty": null,
       "brokers": [
         "한국투자증권"
       ],
       "retailShares": 550000,
-      "retailSharesMax": 660000,
-      "retailEstimated": true,
       "totalShares": 2200000,
-      "summary": null,
+      "summary": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업 · 발전용 연료전지 인버터, ESS용 PCS, 수전해 정류기",
       "status": "tentative"
     },
     {
@@ -530,29 +528,6 @@
       "retailEstimated": true,
       "totalShares": 2200000,
       "summary": "기업이 생성형 AI를 도입·운영·확장하도록 돕는 통합 플랫폼 GenOS를 자체 개발해 라이선스와 맞춤형 AI 에이전트 구축·유지보수, GPU 등 하드웨어…",
-      "status": "tentative"
-    },
-    {
-      "id": "태석광학",
-      "name": "태석광학",
-      "market": null,
-      "subscriptionStart": "2026-12-14",
-      "subscriptionEnd": "2026-12-15",
-      "refundDate": "2026-12-17",
-      "listingDate": null,
-      "finalPrice": null,
-      "bandLow": 17500,
-      "bandHigh": null,
-      "minQty": null,
-      "brokers": [
-        "신한투자증권",
-        "대신증권"
-      ],
-      "retailShares": 619500,
-      "retailSharesMax": 743400,
-      "retailEstimated": true,
-      "totalShares": 2478000,
-      "summary": null,
       "status": "tentative"
     },
     {
@@ -641,6 +616,51 @@
       "retailSharesMax": 420000,
       "retailEstimated": true,
       "totalShares": 1400000,
+      "summary": null,
+      "status": "tentative"
+    },
+    {
+      "id": "비엔케이제4호기업인수목적",
+      "name": "비엔케이제4호기업인수목적",
+      "market": null,
+      "subscriptionStart": "2027-01-11",
+      "subscriptionEnd": "2027-01-12",
+      "refundDate": "2027-01-14",
+      "listingDate": null,
+      "finalPrice": null,
+      "bandLow": 2000,
+      "bandHigh": null,
+      "minQty": null,
+      "brokers": [
+        "BNK투자증권"
+      ],
+      "retailShares": 1875000,
+      "retailSharesMax": 2250000,
+      "retailEstimated": true,
+      "totalShares": 7500000,
+      "summary": null,
+      "status": "tentative"
+    },
+    {
+      "id": "태석광학",
+      "name": "태석광학",
+      "market": null,
+      "subscriptionStart": "2027-01-18",
+      "subscriptionEnd": "2027-01-19",
+      "refundDate": "2027-01-21",
+      "listingDate": null,
+      "finalPrice": null,
+      "bandLow": 17500,
+      "bandHigh": null,
+      "minQty": null,
+      "brokers": [
+        "신한투자증권",
+        "대신증권"
+      ],
+      "retailShares": 619500,
+      "retailSharesMax": 743400,
+      "retailEstimated": true,
+      "totalShares": 2478000,
       "summary": null,
       "status": "tentative"
     },
