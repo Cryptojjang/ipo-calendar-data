@@ -1,47 +1,7 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "source": "KIND(한국거래소) 공모기업현황, DART 증권신고서 자동 수집",
   "items": [
-    {
-      "id": "dongwon-parts",
-      "name": "동원파츠",
-      "market": "KOSDAQ",
-      "subscriptionStart": "2026-11-02",
-      "subscriptionEnd": "2026-11-03",
-      "refundDate": "2026-11-05",
-      "listingDate": "2026-11-10",
-      "finalPrice": 26500,
-      "bandLow": 23000,
-      "bandHigh": 26500,
-      "minQty": 20,
-      "brokers": [
-        "삼성증권"
-      ],
-      "retailShares": 507500,
-      "totalShares": 2030000,
-      "summary": "반도체 전공정 중 식각·증착 공정 장비에 들어가는 샤워헤드와 챔버 부품 등 고기능 정밀 부품을 알루미늄·스테인리스스틸 소재로 제조하는 회사입니다",
-      "status": "confirmed"
-    },
-    {
-      "id": "baropharm",
-      "name": "바로팜",
-      "market": "KOSDAQ",
-      "subscriptionStart": "2026-11-02",
-      "subscriptionEnd": "2026-11-03",
-      "refundDate": "2026-11-05",
-      "listingDate": "2026-11-11",
-      "finalPrice": 16400,
-      "bandLow": 16400,
-      "bandHigh": 20200,
-      "minQty": 20,
-      "brokers": [
-        "미래에셋증권"
-      ],
-      "retailShares": 445000,
-      "totalShares": 1780000,
-      "summary": "IT 기술을 기반으로 약국의 의약품 주문 통합, 가격·재고 비교, 결제·반품과 의약품 정보검색·교육·경영지원 기능을 제공하는 약국용 헬스케어 플랫폼 회사입니다",
-      "status": "confirmed"
-    },
     {
       "id": "nex-i",
       "name": "넥스아이",
@@ -340,24 +300,22 @@
     {
       "id": "엔키화이트햇",
       "name": "엔키화이트햇",
-      "market": null,
+      "market": "KOSDAQ",
       "subscriptionStart": "2026-12-01",
       "subscriptionEnd": "2026-12-02",
       "refundDate": "2026-12-04",
-      "listingDate": null,
-      "finalPrice": null,
+      "listingDate": "2026-12-11",
+      "finalPrice": 16500,
       "bandLow": 13000,
-      "bandHigh": null,
+      "bandHigh": 16500,
       "minQty": null,
       "brokers": [
         "신영증권"
       ],
       "retailShares": 425000,
-      "retailSharesMax": 510000,
-      "retailEstimated": true,
       "totalShares": 1700000,
-      "summary": null,
-      "status": "tentative"
+      "summary": "소프트웨어 개발 및 공급업 · OFFen(올인원 오펜시브 보안 제품)",
+      "status": "confirmed"
     },
     {
       "id": "우리투자제1호기업인수목적",
@@ -423,6 +381,26 @@
       "status": "tentative"
     },
     {
+      "id": "인터엑스",
+      "name": "인터엑스",
+      "market": "KOSDAQ",
+      "subscriptionStart": "2026-12-09",
+      "subscriptionEnd": "2026-12-10",
+      "refundDate": "2026-12-14",
+      "listingDate": "2026-12-21",
+      "finalPrice": null,
+      "bandLow": 10000,
+      "bandHigh": 13000,
+      "minQty": null,
+      "brokers": [
+        "한국투자증권"
+      ],
+      "retailShares": 750000,
+      "totalShares": 3000000,
+      "summary": "소프트웨어 개발 및 공급업 · 1)AX솔루션, 2)AX컨설팅, 3)AX제품",
+      "status": "tentative"
+    },
+    {
       "id": "다비오",
       "name": "다비오",
       "market": null,
@@ -441,28 +419,6 @@
       "retailSharesMax": 300000,
       "retailEstimated": true,
       "totalShares": 1000000,
-      "summary": null,
-      "status": "tentative"
-    },
-    {
-      "id": "인터엑스",
-      "name": "인터엑스",
-      "market": null,
-      "subscriptionStart": "2026-12-09",
-      "subscriptionEnd": "2026-12-10",
-      "refundDate": "2026-12-14",
-      "listingDate": null,
-      "finalPrice": null,
-      "bandLow": 10000,
-      "bandHigh": null,
-      "minQty": null,
-      "brokers": [
-        "한국투자증권"
-      ],
-      "retailShares": 750000,
-      "retailSharesMax": 900000,
-      "retailEstimated": true,
-      "totalShares": 3000000,
       "summary": null,
       "status": "tentative"
     },
