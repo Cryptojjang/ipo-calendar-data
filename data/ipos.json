@@ -443,6 +443,28 @@
       "status": "tentative"
     },
     {
+      "id": "KTE",
+      "name": "KTE",
+      "market": null,
+      "subscriptionStart": "2026-12-14",
+      "subscriptionEnd": "2026-12-15",
+      "refundDate": "2026-12-17",
+      "listingDate": null,
+      "finalPrice": null,
+      "bandLow": 19000,
+      "bandHigh": null,
+      "minQty": null,
+      "brokers": [
+        "NH투자증권"
+      ],
+      "retailShares": 704000,
+      "retailSharesMax": 844800,
+      "retailEstimated": true,
+      "totalShares": 2816000,
+      "summary": null,
+      "status": "tentative"
+    },
+    {
       "id": "엠디에스코리아",
       "name": "엠디에스코리아",
       "market": null,
@@ -487,28 +509,6 @@
       "status": "tentative"
     },
     {
-      "id": "KTE",
-      "name": "KTE",
-      "market": null,
-      "subscriptionStart": "2026-12-14",
-      "subscriptionEnd": "2026-12-15",
-      "refundDate": "2026-12-17",
-      "listingDate": null,
-      "finalPrice": null,
-      "bandLow": 19000,
-      "bandHigh": null,
-      "minQty": null,
-      "brokers": [
-        "NH투자증권"
-      ],
-      "retailShares": 704000,
-      "retailSharesMax": 844800,
-      "retailEstimated": true,
-      "totalShares": 2816000,
-      "summary": null,
-      "status": "tentative"
-    },
-    {
       "id": "이나인페이",
       "name": "이나인페이",
       "market": null,
@@ -531,6 +531,26 @@
       "status": "tentative"
     },
     {
+      "id": "피지티",
+      "name": "피지티",
+      "market": "KOSDAQ",
+      "subscriptionStart": "2026-12-17",
+      "subscriptionEnd": "2026-12-18",
+      "refundDate": "2026-12-22",
+      "listingDate": "2026-12-29",
+      "finalPrice": null,
+      "bandLow": 18000,
+      "bandHigh": 20000,
+      "minQty": null,
+      "brokers": [
+        "한국투자증권"
+      ],
+      "retailShares": 350000,
+      "totalShares": 1400000,
+      "summary": "기타 화학제품 제조업 · 이차전지 전해액 소재(LiPF6), 화장품 첨가제(PHC-01 등) 등 정밀화학제품",
+      "status": "tentative"
+    },
+    {
       "id": "범한메카텍",
       "name": "범한메카텍",
       "market": null,
@@ -550,28 +570,6 @@
       "retailSharesMax": 2610000,
       "retailEstimated": true,
       "totalShares": 8700000,
-      "summary": null,
-      "status": "tentative"
-    },
-    {
-      "id": "피지티",
-      "name": "피지티",
-      "market": null,
-      "subscriptionStart": "2026-12-17",
-      "subscriptionEnd": "2026-12-18",
-      "refundDate": "2026-12-22",
-      "listingDate": null,
-      "finalPrice": null,
-      "bandLow": 18000,
-      "bandHigh": null,
-      "minQty": null,
-      "brokers": [
-        "한국투자증권"
-      ],
-      "retailShares": 350000,
-      "retailSharesMax": 420000,
-      "retailEstimated": true,
-      "totalShares": 1400000,
       "summary": null,
       "status": "tentative"
     },
