@@ -1,27 +1,7 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "source": "KIND(한국거래소) 공모기업현황, DART 증권신고서 자동 수집",
   "items": [
-    {
-      "id": "nex-i",
-      "name": "넥스아이",
-      "market": "KOSDAQ",
-      "subscriptionStart": "2026-11-03",
-      "subscriptionEnd": "2026-11-04",
-      "refundDate": "2026-11-06",
-      "listingDate": "2026-11-12",
-      "finalPrice": 8000,
-      "bandLow": 10500,
-      "bandHigh": 13000,
-      "minQty": 10,
-      "brokers": [
-        "한국투자증권"
-      ],
-      "retailShares": 1250000,
-      "totalShares": 5000000,
-      "summary": "면역항암제가 듣지 않는 원인 인자를 찾아 이를 표적하는 항암 신약을 개발하는 신약개발 회사입니다",
-      "status": "confirmed"
-    },
     {
       "id": "youngkwang-ykmc",
       "name": "영광와이케이엠씨",
