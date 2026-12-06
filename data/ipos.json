@@ -1,27 +1,7 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "source": "KIND(한국거래소) 공모기업현황, DART 증권신고서 자동 수집",
   "items": [
-    {
-      "id": "youngkwang-ykmc",
-      "name": "영광와이케이엠씨",
-      "market": "KOSDAQ",
-      "subscriptionStart": "2026-11-04",
-      "subscriptionEnd": "2026-11-05",
-      "refundDate": "2026-11-09",
-      "listingDate": "2026-11-16",
-      "finalPrice": 11000,
-      "bandLow": 9400,
-      "bandHigh": 11000,
-      "minQty": 20,
-      "brokers": [
-        "대신증권"
-      ],
-      "retailShares": 575000,
-      "totalShares": 2300000,
-      "summary": "반도체·디스플레이 생산장비용 핵심 부품의 정밀가공, 특수표면처리, 정밀세정을 주력으로 하고, 항공기 부품 표면처리와 평면유리 제조장비용 부품 가공·조립도…",
-      "status": "confirmed"
-    },
     {
       "id": "optonics",
       "name": "옵토닉스",
@@ -40,7 +20,13 @@
       "retailShares": 550000,
       "totalShares": 2200000,
       "summary": "유도무기 등 무기체계의 관성항법장치에 들어가는 RLG·FOG 핵심 광학부품을 만드는 광소재 기업입니다",
-      "status": "confirmed"
+      "status": "confirmed",
+      "instRatio": 1201.81,
+      "lockupPct": 5.62,
+      "subRatio": 1343.32,
+      "propRatio": 2686.0,
+      "ratioKind": "final",
+      "ratioSource": "38커뮤니케이션"
     },
     {
       "id": "al-robot",
@@ -60,7 +46,13 @@
       "retailShares": 600000,
       "totalShares": 2400000,
       "summary": "고정밀 센서 기술을 바탕으로 로봇용 힘/토크센서와 융합 제어장치를 만드는 회사입니다",
-      "status": "confirmed"
+      "status": "confirmed",
+      "instRatio": 871.74,
+      "lockupPct": 1.13,
+      "subRatio": 834.73,
+      "propRatio": 1669.0,
+      "ratioKind": "final",
+      "ratioSource": "38커뮤니케이션"
     },
     {
       "id": "하나에어로다이내믹스",
@@ -100,7 +92,12 @@
       "retailShares": 500000,
       "totalShares": 2000000,
       "summary": "그외 기타 전문, 과학 및 기술 서비스업 · 3D 세포배양 플랫폼 및 서비스",
-      "status": "confirmed"
+      "status": "confirmed",
+      "instRatio": 187.1,
+      "subRatio": 172.0,
+      "propRatio": 344.83,
+      "ratioKind": "final",
+      "ratioSource": "38커뮤니케이션"
     },
     {
       "id": "제이앤티지",
@@ -165,7 +162,13 @@
       "retailShares": 200000,
       "totalShares": 800000,
       "summary": "통신 및 방송 장비 제조업 · LTE 및 5G 통신장비",
-      "status": "confirmed"
+      "status": "confirmed",
+      "instRatio": 173.42,
+      "lockupPct": 0.57,
+      "subRatio": 2.0,
+      "propRatio": 4.19,
+      "ratioKind": "final",
+      "ratioSource": "38커뮤니케이션"
     },
     {
       "id": "에스에프씨",
@@ -231,7 +234,12 @@
       "retailShares": 1562500,
       "totalShares": 6250000,
       "summary": "금융 지원 서비스업 · 기업인수합병",
-      "status": "confirmed"
+      "status": "confirmed",
+      "instRatio": 1275.8,
+      "subRatio": 253.0,
+      "propRatio": 506.49,
+      "ratioKind": "final",
+      "ratioSource": "38커뮤니케이션"
     },
     {
       "id": "케이엠에프",
@@ -295,7 +303,13 @@
       "retailShares": 425000,
       "totalShares": 1700000,
       "summary": "소프트웨어 개발 및 공급업 · OFFen(올인원 오펜시브 보안 제품)",
-      "status": "confirmed"
+      "status": "confirmed",
+      "instRatio": 933.57,
+      "lockupPct": 1.78,
+      "subRatio": 523.0,
+      "propRatio": 1047.25,
+      "ratioKind": "final",
+      "ratioSource": "38커뮤니케이션"
     },
     {
       "id": "우리투자제1호기업인수목적",
