@@ -1,12 +1,15 @@
-# 공모주 일정 자동 갱신
-# 매일 오전 7시(한국시간)에 KIND·DART에서 일정을 모아 data/ipos.json 을 갱신해요.
+# 공모주 일정·경쟁률 자동 갱신
+# - 매일 오전 7시(한국시간): KIND·DART에서 일정을 모아 data/ipos.json 을 새로 만들고 경쟁률을 합쳐요.
+# - 평일 9시~16시 매시 10분, 17시 40분, 18시 40분(한국시간): 경쟁률만 다시 모아 합쳐요. (청약 중 집계·마감 결과)
 # 앱은 이 파일의 raw 주소(VITE_IPO_DATA_URL)를 읽어요.
 name: 공모주 일정 자동 갱신
 
 on:
   schedule:
-    - cron: "0 22 * * *" # UTC 22:00 = 한국시간 07:00
-  workflow_dispatch: {} # Actions 탭에서 "Run workflow"로 바로 실행
+    - cron: "0 22 * * *" # UTC 22:00 = 한국시간 07:00 (일정 + 경쟁률)
+    - cron: "10 0-7 * * 1-5" # 한국시간 평일 09:10~16:10 매시 (경쟁률)
+    - cron: "40 8,9 * * 1-5" # 한국시간 평일 17:40, 18:40 (마감 경쟁률)
+  workflow_dispatch: {} # Actions 탭에서 "Run workflow"로 바로 실행 (일정 + 경쟁률)
 
 permissions:
   contents: write
@@ -23,22 +26,35 @@ jobs:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-node@v4
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 22 * * *'
         with:
           node-version: 20
 
       - name: 일정 수집
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 22 * * *'
         env:
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
         run: node scripts/update-ipos.mjs
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 경쟁률 수집 (38커뮤니케이션, 실패해도 일정은 저장)
+        continue-on-error: true
+        run: |
+          pip install --quiet requests
+          python scripts/update-competition.py data/ipos.json
+
       - name: 바뀐 내용이 있으면 저장
         run: |
           if git diff --quiet -- data/ipos.json; then
-            echo "바뀐 일정이 없어요"
+            echo "바뀐 내용이 없어요"
             exit 0
           fi
           git config user.name "ipo-calendar-bot"
           git config user.email "ipo-calendar-bot@users.noreply.github.com"
           git add data/ipos.json
-          git commit -m "공모주 일정 자동 갱신 $(TZ=Asia/Seoul date +%Y-%m-%d)"
+          git commit -m "공모주 일정·경쟁률 자동 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+          git pull --rebase --quiet || true
           git push
