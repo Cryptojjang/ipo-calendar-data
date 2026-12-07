@@ -1,33 +1,7 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "source": "KIND(한국거래소) 공모기업현황, DART 증권신고서 자동 수집",
   "items": [
-    {
-      "id": "optonics",
-      "name": "옵토닉스",
-      "market": "KOSDAQ",
-      "subscriptionStart": "2026-11-05",
-      "subscriptionEnd": "2026-11-06",
-      "refundDate": "2026-11-10",
-      "listingDate": "2026-11-17",
-      "finalPrice": 12000,
-      "bandLow": 10000,
-      "bandHigh": 12000,
-      "minQty": 20,
-      "brokers": [
-        "한국투자증권"
-      ],
-      "retailShares": 550000,
-      "totalShares": 2200000,
-      "summary": "유도무기 등 무기체계의 관성항법장치에 들어가는 RLG·FOG 핵심 광학부품을 만드는 광소재 기업입니다",
-      "status": "confirmed",
-      "instRatio": 1201.81,
-      "lockupPct": 5.62,
-      "subRatio": 1343.32,
-      "propRatio": 2686.0,
-      "ratioKind": "final",
-      "ratioSource": "38커뮤니케이션"
-    },
     {
       "id": "al-robot",
       "name": "에이엘로봇",
@@ -437,6 +411,28 @@
       "status": "tentative"
     },
     {
+      "id": "genon",
+      "name": "제논",
+      "market": "KOSDAQ",
+      "subscriptionStart": "2026-12-14",
+      "subscriptionEnd": "2026-12-15",
+      "refundDate": "2026-12-17",
+      "listingDate": null,
+      "finalPrice": null,
+      "bandLow": 9700,
+      "bandHigh": 12200,
+      "minQty": 20,
+      "brokers": [
+        "삼성증권"
+      ],
+      "retailShares": 550000,
+      "retailSharesMax": 660000,
+      "retailEstimated": true,
+      "totalShares": 2200000,
+      "summary": "기업이 생성형 AI를 도입·운영·확장하도록 돕는 통합 플랫폼 GenOS를 자체 개발해 라이선스와 맞춤형 AI 에이전트 구축·유지보수, GPU 등 하드웨어…",
+      "status": "tentative"
+    },
+    {
       "id": "KTE",
       "name": "KTE",
       "market": null,
@@ -478,28 +474,6 @@
       "retailEstimated": true,
       "totalShares": 2250000,
       "summary": null,
-      "status": "tentative"
-    },
-    {
-      "id": "genon",
-      "name": "제논",
-      "market": "KOSDAQ",
-      "subscriptionStart": "2026-12-14",
-      "subscriptionEnd": "2026-12-15",
-      "refundDate": "2026-12-17",
-      "listingDate": null,
-      "finalPrice": null,
-      "bandLow": 9700,
-      "bandHigh": 12200,
-      "minQty": 20,
-      "brokers": [
-        "삼성증권"
-      ],
-      "retailShares": 550000,
-      "retailSharesMax": 660000,
-      "retailEstimated": true,
-      "totalShares": 2200000,
-      "summary": "기업이 생성형 AI를 도입·운영·확장하도록 돕는 통합 플랫폼 GenOS를 자체 개발해 라이선스와 맞춤형 AI 에이전트 구축·유지보수, GPU 등 하드웨어…",
       "status": "tentative"
     },
     {
