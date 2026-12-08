@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "source": "KIND(한국거래소) 공모기업현황, DART 증권신고서 자동 수집",
   "items": [
     {
@@ -519,29 +519,6 @@
       "status": "tentative"
     },
     {
-      "id": "범한메카텍",
-      "name": "범한메카텍",
-      "market": null,
-      "subscriptionStart": "2026-12-17",
-      "subscriptionEnd": "2026-12-18",
-      "refundDate": "2026-12-22",
-      "listingDate": null,
-      "finalPrice": null,
-      "bandLow": 22800,
-      "bandHigh": null,
-      "minQty": null,
-      "brokers": [
-        "NH투자증권",
-        "유진증권"
-      ],
-      "retailShares": 2175000,
-      "retailSharesMax": 2610000,
-      "retailEstimated": true,
-      "totalShares": 8700000,
-      "summary": null,
-      "status": "tentative"
-    },
-    {
       "id": "비엔케이제4호기업인수목적",
       "name": "비엔케이제4호기업인수목적",
       "market": null,
@@ -604,6 +581,29 @@
       "retailShares": 1000000,
       "totalShares": 4000000,
       "summary": "기초 화학물질 제조업 · 양극재 원료 소재(탄산리튬, MHP 등) 등",
+      "status": "tentative"
+    },
+    {
+      "id": "범한메카텍",
+      "name": "범한메카텍",
+      "market": null,
+      "subscriptionStart": "2027-01-25",
+      "subscriptionEnd": "2027-01-26",
+      "refundDate": "2027-01-28",
+      "listingDate": null,
+      "finalPrice": null,
+      "bandLow": 22800,
+      "bandHigh": null,
+      "minQty": null,
+      "brokers": [
+        "NH투자증권",
+        "유진증권"
+      ],
+      "retailShares": 2175000,
+      "retailSharesMax": 2610000,
+      "retailEstimated": true,
+      "totalShares": 8700000,
+      "summary": null,
       "status": "tentative"
     }
   ]
