@@ -283,14 +283,39 @@ export async function fetchDart({ today, key, fetchImpl = fetch, log = console.l
         retailSharesMax: p.totalShares ? Math.round(p.totalShares * 0.3) : undefined,
         retailEstimated: Boolean(p.totalShares),
         source: "DART",
+        corpCode,
       });
     } catch (error) {
       log(`DART 상세 실패 ${corpName}: ${error.message}`);
     }
     await sleep(200);
   }
-  log(`DART 수집 ${items.filter((i) => inWindow(i, today)).length}건 (기간 내)`);
-  return items.filter((i) => inWindow(i, today));
+  const inWin = items.filter((i) => inWindow(i, today));
+  // 공모 철회 확인: 기간 안 종목만, 최근 120일 공시에 "철회신고서"가 마지막 증권신고서보다 늦게 있으면 철회로 봐요
+  for (const it of inWin) {
+    try {
+      const res = await dartJson(
+        "list.json",
+        { crtfc_key: key, corp_code: it.corpCode, bgn_de: addDays(today, -120).replace(/-/g, ""), end_de: end, page_count: "100" },
+        fetchImpl,
+      );
+      if (res.status !== "000") continue;
+      const list = res.list ?? [];
+      const last = (re) => list.filter((f) => re.test(String(f.report_nm ?? ""))).map((f) => String(f.rcept_dt ?? "")).sort().pop();
+      const withdrawnAt = last(/철회신고서/);
+      const filedAt = last(/^(?!.*철회).*증권신고서/);
+      if (withdrawnAt && (!filedAt || withdrawnAt >= filedAt)) {
+        it.withdrawn = true;
+        it.withdrawnAt = withdrawnAt;
+        log(`DART 공모 철회: ${it.name} (${withdrawnAt})`);
+      }
+    } catch (error) {
+      log(`DART 철회 확인 실패 ${it.name}: ${error.message}`);
+    }
+    await sleep(200);
+  }
+  log(`DART 수집 ${inWin.filter((i) => !i.withdrawn).length}건 (기간 내), 철회 ${inWin.filter((i) => i.withdrawn).length}건`);
+  return inWin;
 }
 
 // ---------- 합치기 ----------
@@ -327,6 +352,12 @@ export function mergeIpos({ kind, dart, previous, overrides = {}, today }) {
   const merged = [];
   const used = new Set();
   const prevItems = previous?.items ?? [];
+  // 공모 철회 종목(DART 철회신고서)은 KIND·이전 데이터에 남아 있어도 빼요
+  const withdrawn = dart.filter((d) => d.withdrawn);
+  dart = dart.filter((d) => !d.withdrawn);
+  const isWithdrawn = (m) => withdrawn.some((w) => sameIpo(w, m));
+  // 수동 제외: overrides.json 에 { "종목명": { "_exclude": true } }
+  const isExcluded = (m) => Boolean((overrides[m.id] ?? overrides[m.name])?._exclude);
 
   const findPrev = (item) => prevItems.find((p) => sameIpo(p, item));
 
@@ -391,12 +422,15 @@ export function mergeIpos({ kind, dart, previous, overrides = {}, today }) {
 
   const result = merged
     .filter((m) => inWindow(m, today))
+    .filter((m) => !isWithdrawn(m) && !isExcluded(m))
     // 청약 증권사가 없는 항목은 일반 청약 공모주가 아니라서 빼요 (이전 데이터에 남아 있어도)
     .map((m) => ({ ...m, brokers: (m.brokers ?? []).filter((b) => /[가-힣A-Za-z]/.test(String(b))) }))
     .filter((m) => m.brokers.length > 0)
     .map((m) => {
-      const o = overrides[m.id] ?? overrides[m.name] ?? {};
+      const o = Object.fromEntries(Object.entries(overrides[m.id] ?? overrides[m.name] ?? {}).filter(([k]) => !k.startsWith("_")));
       const item = { ...m, ...o };
+      delete item.corpCode;
+      delete item.source;
       // 스팩처럼 희망가 범위가 한 가격뿐이면 그 가격이 공모가예요
       if (!item.finalPrice && item.bandLow && item.bandLow === item.bandHigh) item.finalPrice = item.bandLow;
       item.status = item.finalPrice ? "confirmed" : "tentative";
