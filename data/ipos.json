@@ -74,51 +74,6 @@
       "ratioSource": "38커뮤니케이션"
     },
     {
-      "id": "제이앤티지",
-      "name": "제이앤티지",
-      "market": null,
-      "subscriptionStart": "2026-11-12",
-      "subscriptionEnd": "2026-11-13",
-      "refundDate": "2026-11-17",
-      "listingDate": null,
-      "finalPrice": null,
-      "bandLow": 26400,
-      "bandHigh": null,
-      "minQty": null,
-      "brokers": [
-        "대신증권",
-        "NH투자증권"
-      ],
-      "retailShares": 1075000,
-      "retailSharesMax": 1290000,
-      "retailEstimated": true,
-      "totalShares": 4300000,
-      "summary": null,
-      "status": "tentative"
-    },
-    {
-      "id": "씨앤엠",
-      "name": "씨앤엠",
-      "market": null,
-      "subscriptionStart": "2026-11-12",
-      "subscriptionEnd": "2026-11-13",
-      "refundDate": "2026-11-17",
-      "listingDate": null,
-      "finalPrice": null,
-      "bandLow": 10000,
-      "bandHigh": null,
-      "minQty": null,
-      "brokers": [
-        "한국투자증권"
-      ],
-      "retailShares": 737500,
-      "retailSharesMax": 885000,
-      "retailEstimated": true,
-      "totalShares": 2950000,
-      "summary": null,
-      "status": "tentative"
-    },
-    {
       "id": "유캐스트",
       "name": "유캐스트",
       "market": "KOSDAQ",
@@ -145,52 +100,6 @@
       "ratioSource": "38커뮤니케이션"
     },
     {
-      "id": "에스에프씨",
-      "name": "에스에프씨",
-      "market": null,
-      "subscriptionStart": "2026-11-18",
-      "subscriptionEnd": "2026-11-19",
-      "refundDate": "2026-11-23",
-      "listingDate": null,
-      "finalPrice": null,
-      "bandLow": 31600,
-      "bandHigh": null,
-      "minQty": null,
-      "brokers": [
-        "미래에셋증권",
-        "한국투자증권"
-      ],
-      "retailShares": 1250000,
-      "retailSharesMax": 1500000,
-      "retailEstimated": true,
-      "totalShares": 5000000,
-      "summary": null,
-      "status": "tentative"
-    },
-    {
-      "id": "아델",
-      "name": "아델",
-      "market": null,
-      "subscriptionStart": "2026-11-23",
-      "subscriptionEnd": "2026-11-24",
-      "refundDate": "2026-11-26",
-      "listingDate": null,
-      "finalPrice": null,
-      "bandLow": 18000,
-      "bandHigh": null,
-      "minQty": null,
-      "brokers": [
-        "삼성증권",
-        "미래에셋증권"
-      ],
-      "retailShares": 542500,
-      "retailSharesMax": 651000,
-      "retailEstimated": true,
-      "totalShares": 2170000,
-      "summary": null,
-      "status": "tentative"
-    },
-    {
       "id": "신영해피투모로우제12호기업인수목적",
       "name": "신영스팩12호",
       "market": "KOSDAQ",
@@ -214,50 +123,6 @@
       "propRatio": 506.49,
       "ratioKind": "final",
       "ratioSource": "38커뮤니케이션"
-    },
-    {
-      "id": "케이엠에프",
-      "name": "케이엠에프",
-      "market": null,
-      "subscriptionStart": "2026-11-24",
-      "subscriptionEnd": "2026-11-25",
-      "refundDate": "2026-11-27",
-      "listingDate": null,
-      "finalPrice": null,
-      "bandLow": 15000,
-      "bandHigh": null,
-      "minQty": null,
-      "brokers": [
-        "IBK투자증권"
-      ],
-      "retailShares": 500000,
-      "retailSharesMax": 600000,
-      "retailEstimated": true,
-      "totalShares": 2000000,
-      "summary": null,
-      "status": "tentative"
-    },
-    {
-      "id": "에이엔에이치스트럭쳐",
-      "name": "에이엔에이치스트럭쳐",
-      "market": null,
-      "subscriptionStart": "2026-11-27",
-      "subscriptionEnd": "2026-11-30",
-      "refundDate": "2026-12-02",
-      "listingDate": null,
-      "finalPrice": null,
-      "bandLow": 11200,
-      "bandHigh": null,
-      "minQty": null,
-      "brokers": [
-        "NH투자증권"
-      ],
-      "retailShares": 525000,
-      "retailSharesMax": 630000,
-      "retailEstimated": true,
-      "totalShares": 2100000,
-      "summary": null,
-      "status": "tentative"
     },
     {
       "id": "엔키화이트햇",
@@ -306,49 +171,6 @@
       "status": "confirmed"
     },
     {
-      "id": "이노보테라퓨틱스",
-      "name": "이노보테라퓨틱스",
-      "market": "KOSDAQ",
-      "subscriptionStart": "2026-12-07",
-      "subscriptionEnd": "2026-12-08",
-      "refundDate": "2026-12-10",
-      "listingDate": "2026-12-16",
-      "finalPrice": null,
-      "bandLow": 20000,
-      "bandHigh": 24000,
-      "minQty": null,
-      "brokers": [
-        "한국투자증권"
-      ],
-      "retailShares": 550000,
-      "totalShares": 2200000,
-      "summary": "의약품 제조업 · AI 플랫폼 Deepzema를 이용한 신약개발 : 궤양성대장염 치료제 (INV-008, INV-101), 흉터 치료제(INV-001)",
-      "status": "tentative"
-    },
-    {
-      "id": "마더스제약",
-      "name": "마더스제약",
-      "market": null,
-      "subscriptionStart": "2026-12-08",
-      "subscriptionEnd": "2026-12-09",
-      "refundDate": "2026-12-11",
-      "listingDate": null,
-      "finalPrice": null,
-      "bandLow": 11000,
-      "bandHigh": null,
-      "minQty": null,
-      "brokers": [
-        "KB증권",
-        "NH투자증권"
-      ],
-      "retailShares": 600000,
-      "retailSharesMax": 720000,
-      "retailEstimated": true,
-      "totalShares": 2400000,
-      "summary": null,
-      "status": "tentative"
-    },
-    {
       "id": "인터엑스",
       "name": "인터엑스",
       "market": "KOSDAQ",
@@ -390,7 +212,8 @@
       "retailEstimated": true,
       "totalShares": 1000000,
       "summary": null,
-      "status": "tentative"
+      "status": "tentative",
+      "instRatio": 74.28
     },
     {
       "id": "데스틴파워",
