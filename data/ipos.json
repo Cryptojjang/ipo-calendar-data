@@ -366,7 +366,9 @@
       "retailShares": 750000,
       "totalShares": 3000000,
       "summary": "소프트웨어 개발 및 공급업 · 1)AX솔루션, 2)AX컨설팅, 3)AX제품",
-      "status": "tentative"
+      "status": "tentative",
+      "instRatio": 83.81,
+      "lockupPct": 0.08
     },
     {
       "id": "다비오",
@@ -477,28 +479,6 @@
       "status": "tentative"
     },
     {
-      "id": "이나인페이",
-      "name": "이나인페이",
-      "market": null,
-      "subscriptionStart": "2026-12-16",
-      "subscriptionEnd": "2026-12-17",
-      "refundDate": "2026-12-21",
-      "listingDate": null,
-      "finalPrice": null,
-      "bandLow": 7500,
-      "bandHigh": null,
-      "minQty": null,
-      "brokers": [
-        "한국투자증권"
-      ],
-      "retailShares": 1600000,
-      "retailSharesMax": 1920000,
-      "retailEstimated": true,
-      "totalShares": 6400000,
-      "summary": null,
-      "status": "tentative"
-    },
-    {
       "id": "피지티",
       "name": "피지티",
       "market": "KOSDAQ",
@@ -560,6 +540,28 @@
       "retailSharesMax": 743400,
       "retailEstimated": true,
       "totalShares": 2478000,
+      "summary": null,
+      "status": "tentative"
+    },
+    {
+      "id": "이나인페이",
+      "name": "이나인페이",
+      "market": null,
+      "subscriptionStart": "2027-01-19",
+      "subscriptionEnd": "2027-01-20",
+      "refundDate": "2027-01-22",
+      "listingDate": null,
+      "finalPrice": null,
+      "bandLow": 7500,
+      "bandHigh": null,
+      "minQty": null,
+      "brokers": [
+        "한국투자증권"
+      ],
+      "retailShares": 1600000,
+      "retailSharesMax": 1920000,
+      "retailEstimated": true,
+      "totalShares": 6400000,
       "summary": null,
       "status": "tentative"
     },
