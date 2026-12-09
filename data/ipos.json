@@ -1,33 +1,7 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "source": "KIND(한국거래소) 공모기업현황, DART 증권신고서 자동 수집",
   "items": [
-    {
-      "id": "al-robot",
-      "name": "에이엘로봇",
-      "market": "KOSDAQ",
-      "subscriptionStart": "2026-11-06",
-      "subscriptionEnd": "2026-11-09",
-      "refundDate": "2026-11-11",
-      "listingDate": "2026-11-18",
-      "finalPrice": 17600,
-      "bandLow": 15700,
-      "bandHigh": 17600,
-      "minQty": 10,
-      "brokers": [
-        "대신증권"
-      ],
-      "retailShares": 600000,
-      "totalShares": 2400000,
-      "summary": "고정밀 센서 기술을 바탕으로 로봇용 힘/토크센서와 융합 제어장치를 만드는 회사입니다",
-      "status": "confirmed",
-      "instRatio": 871.74,
-      "lockupPct": 1.13,
-      "subRatio": 834.73,
-      "propRatio": 1669.0,
-      "ratioKind": "final",
-      "ratioSource": "38커뮤니케이션"
-    },
     {
       "id": "하나에어로다이내믹스",
       "name": "하나에어로",
@@ -211,12 +185,7 @@
       "totalShares": 850000,
       "summary": "소프트웨어 개발 및 공급업 · 공간정보소프트웨어 개발 공급",
       "status": "confirmed",
-      "instRatio": 74.28,
-      "subRatio": 1.44,
-      "propRatio": 2.88,
-      "ratioAt": "2026-12-09 20:07",
-      "ratioKind": "live",
-      "ratioSource": "대신증권"
+      "instRatio": 74.28
     },
     {
       "id": "데스틴파워",
