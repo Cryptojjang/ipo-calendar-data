@@ -211,7 +211,12 @@
       "totalShares": 850000,
       "summary": "소프트웨어 개발 및 공급업 · 공간정보소프트웨어 개발 공급",
       "status": "confirmed",
-      "instRatio": 74.28
+      "instRatio": 74.28,
+      "subRatio": 1.44,
+      "propRatio": 2.88,
+      "ratioAt": "2026-12-09 20:07",
+      "ratioKind": "live",
+      "ratioSource": "대신증권"
     },
     {
       "id": "데스틴파워",
