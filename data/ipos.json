@@ -195,24 +195,22 @@
     {
       "id": "다비오",
       "name": "다비오",
-      "market": null,
+      "market": "KOSDAQ",
       "subscriptionStart": "2026-12-09",
       "subscriptionEnd": "2026-12-10",
       "refundDate": "2026-12-14",
-      "listingDate": null,
-      "finalPrice": null,
+      "listingDate": "2026-12-18",
+      "finalPrice": 10000,
       "bandLow": 12300,
-      "bandHigh": null,
+      "bandHigh": 16600,
       "minQty": null,
       "brokers": [
         "대신증권"
       ],
-      "retailShares": 250000,
-      "retailSharesMax": 300000,
-      "retailEstimated": true,
-      "totalShares": 1000000,
-      "summary": null,
-      "status": "tentative",
+      "retailShares": 212500,
+      "totalShares": 850000,
+      "summary": "소프트웨어 개발 및 공급업 · 공간정보소프트웨어 개발 공급",
+      "status": "confirmed",
       "instRatio": 74.28
     },
     {
@@ -233,6 +231,28 @@
       "retailShares": 550000,
       "totalShares": 2200000,
       "summary": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업 · 발전용 연료전지 인버터, ESS용 PCS, 수전해 정류기",
+      "status": "tentative"
+    },
+    {
+      "id": "엠디에스코리아",
+      "name": "엠디에스코리아",
+      "market": null,
+      "subscriptionStart": "2026-12-14",
+      "subscriptionEnd": "2026-12-15",
+      "refundDate": "2026-12-17",
+      "listingDate": null,
+      "finalPrice": null,
+      "bandLow": 9500,
+      "bandHigh": null,
+      "minQty": null,
+      "brokers": [
+        "미래에셋증권"
+      ],
+      "retailShares": 562500,
+      "retailSharesMax": 675000,
+      "retailEstimated": true,
+      "totalShares": 2250000,
+      "summary": null,
       "status": "tentative"
     },
     {
@@ -276,28 +296,6 @@
       "retailSharesMax": 844800,
       "retailEstimated": true,
       "totalShares": 2816000,
-      "summary": null,
-      "status": "tentative"
-    },
-    {
-      "id": "엠디에스코리아",
-      "name": "엠디에스코리아",
-      "market": null,
-      "subscriptionStart": "2026-12-14",
-      "subscriptionEnd": "2026-12-15",
-      "refundDate": "2026-12-17",
-      "listingDate": null,
-      "finalPrice": null,
-      "bandLow": 9500,
-      "bandHigh": null,
-      "minQty": null,
-      "brokers": [
-        "미래에셋증권"
-      ],
-      "retailShares": 562500,
-      "retailSharesMax": 675000,
-      "retailEstimated": true,
-      "totalShares": 2250000,
       "summary": null,
       "status": "tentative"
     },
