@@ -205,7 +205,9 @@
       "retailShares": 550000,
       "totalShares": 2200000,
       "summary": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업 · 발전용 연료전지 인버터, ESS용 PCS, 수전해 정류기",
-      "status": "tentative"
+      "status": "tentative",
+      "instRatio": 217.02,
+      "lockupPct": 1.85
     },
     {
       "id": "엠디에스코리아",
