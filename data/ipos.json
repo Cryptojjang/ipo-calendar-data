@@ -152,7 +152,7 @@
       "subscriptionEnd": "2026-12-10",
       "refundDate": "2026-12-14",
       "listingDate": "2026-12-21",
-      "finalPrice": null,
+      "finalPrice": 8000,
       "bandLow": 10000,
       "bandHigh": 13000,
       "minQty": null,
@@ -162,7 +162,7 @@
       "retailShares": 750000,
       "totalShares": 3000000,
       "summary": "소프트웨어 개발 및 공급업 · 1)AX솔루션, 2)AX컨설팅, 3)AX제품",
-      "status": "tentative",
+      "status": "confirmed",
       "instRatio": 83.81,
       "lockupPct": 0.08
     },
@@ -212,23 +212,21 @@
     {
       "id": "엠디에스코리아",
       "name": "엠디에스코리아",
-      "market": null,
+      "market": "KOSDAQ",
       "subscriptionStart": "2026-12-14",
       "subscriptionEnd": "2026-12-15",
       "refundDate": "2026-12-17",
-      "listingDate": null,
+      "listingDate": "2026-12-23",
       "finalPrice": null,
       "bandLow": 9500,
-      "bandHigh": null,
+      "bandHigh": 11500,
       "minQty": null,
       "brokers": [
         "미래에셋증권"
       ],
       "retailShares": 562500,
-      "retailSharesMax": 675000,
-      "retailEstimated": true,
       "totalShares": 2250000,
-      "summary": null,
+      "summary": "기타 식품 제조업 · 샐러드류(샐러드미인), 간편식류, 젤리류(젤리블리), 기타류(소스 등)",
       "status": "tentative"
     },
     {
@@ -251,28 +249,6 @@
       "retailEstimated": true,
       "totalShares": 2200000,
       "summary": "기업이 생성형 AI를 도입·운영·확장하도록 돕는 통합 플랫폼 GenOS를 자체 개발해 라이선스와 맞춤형 AI 에이전트 구축·유지보수, GPU 등 하드웨어…",
-      "status": "tentative"
-    },
-    {
-      "id": "KTE",
-      "name": "KTE",
-      "market": null,
-      "subscriptionStart": "2026-12-14",
-      "subscriptionEnd": "2026-12-15",
-      "refundDate": "2026-12-17",
-      "listingDate": null,
-      "finalPrice": null,
-      "bandLow": 19000,
-      "bandHigh": null,
-      "minQty": null,
-      "brokers": [
-        "NH투자증권"
-      ],
-      "retailShares": 704000,
-      "retailSharesMax": 844800,
-      "retailEstimated": true,
-      "totalShares": 2816000,
-      "summary": null,
       "status": "tentative"
     },
     {
