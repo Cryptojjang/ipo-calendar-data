@@ -1,27 +1,7 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "source": "KIND(한국거래소) 공모기업현황, DART 증권신고서 자동 수집",
   "items": [
-    {
-      "id": "하나에어로다이내믹스",
-      "name": "하나에어로",
-      "market": "KOSDAQ",
-      "subscriptionStart": "2026-11-10",
-      "subscriptionEnd": "2026-11-11",
-      "refundDate": "2026-11-13",
-      "listingDate": "2026-11-20",
-      "finalPrice": 5700,
-      "bandLow": 4700,
-      "bandHigh": 5700,
-      "minQty": null,
-      "brokers": [
-        "IBK투자증권"
-      ],
-      "retailShares": 1100000,
-      "totalShares": 4400000,
-      "summary": "항공기,우주선 및 부품 제조업 · 항공기 치공구(39.52%), 항공기 조립(37.41%) 및 항공기부품(22.45%) 등",
-      "status": "confirmed"
-    },
     {
       "id": "엠비디",
       "name": "엠비디",
@@ -210,7 +190,7 @@
       "lockupPct": 1.85,
       "subRatio": 1.73,
       "propRatio": 3.0,
-      "ratioAt": "2026-12-11 23:56",
+      "ratioAt": "2026-12-12 07:31",
       "ratioKind": "live",
       "ratioSource": "38커뮤니케이션"
     },
