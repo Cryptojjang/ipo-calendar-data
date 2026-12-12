@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "source": "KIND(한국거래소) 공모기업현황, DART 증권신고서 자동 수집",
   "items": [
     {
@@ -190,7 +190,7 @@
       "lockupPct": 1.85,
       "subRatio": 1.73,
       "propRatio": 3.0,
-      "ratioAt": "2026-12-12 20:36",
+      "ratioAt": "2026-12-13 07:31",
       "ratioKind": "live",
       "ratioSource": "38커뮤니케이션"
     },
