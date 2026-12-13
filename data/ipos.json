@@ -1,32 +1,7 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "source": "KIND(한국거래소) 공모기업현황, DART 증권신고서 자동 수집",
   "items": [
-    {
-      "id": "엠비디",
-      "name": "엠비디",
-      "market": "KOSDAQ",
-      "subscriptionStart": "2026-11-12",
-      "subscriptionEnd": "2026-11-13",
-      "refundDate": "2026-11-17",
-      "listingDate": "2026-11-24",
-      "finalPrice": 7000,
-      "bandLow": 9600,
-      "bandHigh": 11700,
-      "minQty": null,
-      "brokers": [
-        "하나증권"
-      ],
-      "retailShares": 500000,
-      "totalShares": 2000000,
-      "summary": "그외 기타 전문, 과학 및 기술 서비스업 · 3D 세포배양 플랫폼 및 서비스",
-      "status": "confirmed",
-      "instRatio": 187.1,
-      "subRatio": 172.0,
-      "propRatio": 344.83,
-      "ratioKind": "final",
-      "ratioSource": "38커뮤니케이션"
-    },
     {
       "id": "유캐스트",
       "name": "유캐스트",
@@ -190,7 +165,7 @@
       "lockupPct": 1.85,
       "subRatio": 1.73,
       "propRatio": 3.0,
-      "ratioAt": "2026-12-13 18:22",
+      "ratioAt": "2026-12-14 07:31",
       "ratioKind": "live",
       "ratioSource": "38커뮤니케이션"
     },
