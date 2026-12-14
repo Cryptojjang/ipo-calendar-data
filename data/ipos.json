@@ -165,7 +165,6 @@
       "lockupPct": 1.85,
       "subRatio": 41.38,
       "propRatio": 82.0,
-      "ratioAt": "2026-12-14 09:10",
       "ratioKind": "final",
       "ratioSource": "38커뮤니케이션"
     },
@@ -188,8 +187,8 @@
       "totalShares": 2250000,
       "summary": "기타 식품 제조업 · 샐러드류(샐러드미인), 간편식류, 젤리류(젤리블리), 기타류(소스 등)",
       "status": "tentative",
-      "lockupPct": 1.07,
-      "instRatio": 879.92
+      "instRatio": 879.92,
+      "lockupPct": 1.07
     },
     {
       "id": "genon",
