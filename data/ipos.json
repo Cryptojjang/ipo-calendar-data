@@ -163,10 +163,10 @@
       "status": "tentative",
       "instRatio": 217.02,
       "lockupPct": 1.85,
-      "subRatio": 1.73,
-      "propRatio": 3.0,
+      "subRatio": 12.96,
+      "propRatio": 26.0,
       "ratioAt": "2026-12-14 09:10",
-      "ratioKind": "live",
+      "ratioKind": "final",
       "ratioSource": "38커뮤니케이션"
     },
     {
@@ -188,7 +188,8 @@
       "totalShares": 2250000,
       "summary": "기타 식품 제조업 · 샐러드류(샐러드미인), 간편식류, 젤리류(젤리블리), 기타류(소스 등)",
       "status": "tentative",
-      "lockupPct": 1.07
+      "lockupPct": 1.07,
+      "instRatio": 879.92
     },
     {
       "id": "genon",
@@ -210,7 +211,8 @@
       "retailEstimated": true,
       "totalShares": 2200000,
       "summary": "기업이 생성형 AI를 도입·운영·확장하도록 돕는 통합 플랫폼 GenOS를 자체 개발해 라이선스와 맞춤형 AI 에이전트 구축·유지보수, GPU 등 하드웨어…",
-      "status": "tentative"
+      "status": "tentative",
+      "instRatio": 65.52
     },
     {
       "id": "피지티",
