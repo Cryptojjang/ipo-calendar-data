@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "source": "KIND(한국거래소) 공모기업현황, DART 증권신고서 자동 수집",
   "items": [
     {
@@ -23,7 +23,7 @@
       "status": "confirmed",
       "instRatio": 173.42,
       "lockupPct": 0.57,
-      "subRatio": 2.0,
+      "subRatio": 2,
       "propRatio": 4.19,
       "ratioKind": "final",
       "ratioSource": "38커뮤니케이션"
@@ -48,7 +48,7 @@
       "summary": "금융 지원 서비스업 · 기업인수합병",
       "status": "confirmed",
       "instRatio": 1275.8,
-      "subRatio": 253.0,
+      "subRatio": 253,
       "propRatio": 506.49,
       "ratioKind": "final",
       "ratioSource": "38커뮤니케이션"
@@ -74,7 +74,7 @@
       "status": "confirmed",
       "instRatio": 933.57,
       "lockupPct": 1.78,
-      "subRatio": 523.0,
+      "subRatio": 523,
       "propRatio": 1047.25,
       "ratioKind": "final",
       "ratioSource": "38커뮤니케이션"
@@ -115,6 +115,8 @@
         "한국투자증권"
       ],
       "retailShares": 750000,
+      "retailSharesMax": 900000,
+      "retailEstimated": true,
       "totalShares": 3000000,
       "summary": "소프트웨어 개발 및 공급업 · 1)AX솔루션, 2)AX컨설팅, 3)AX제품",
       "status": "confirmed",
@@ -137,7 +139,7 @@
         "대신증권"
       ],
       "retailShares": 212500,
-      "totalShares": 850000,
+      "totalShares": 1000000,
       "summary": "소프트웨어 개발 및 공급업 · 공간정보소프트웨어 개발 공급",
       "status": "confirmed",
       "instRatio": 74.28
@@ -158,6 +160,8 @@
         "한국투자증권"
       ],
       "retailShares": 550000,
+      "retailSharesMax": 660000,
+      "retailEstimated": true,
       "totalShares": 2200000,
       "summary": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업 · 발전용 연료전지 인버터, ESS용 PCS, 수전해 정류기",
       "status": "tentative",
@@ -184,6 +188,8 @@
         "미래에셋증권"
       ],
       "retailShares": 562500,
+      "retailSharesMax": 675000,
+      "retailEstimated": true,
       "totalShares": 2250000,
       "summary": "기타 식품 제조업 · 샐러드류(샐러드미인), 간편식류, 젤리류(젤리블리), 기타류(소스 등)",
       "status": "tentative",
@@ -229,6 +235,8 @@
         "한국투자증권"
       ],
       "retailShares": 350000,
+      "retailSharesMax": 420000,
+      "retailEstimated": true,
       "totalShares": 1400000,
       "summary": "기타 화학제품 제조업 · 이차전지 전해액 소재(LiPF6), 화장품 첨가제(PHC-01 등) 등 정밀화학제품",
       "status": "tentative"
@@ -252,6 +260,29 @@
       "retailSharesMax": 2250000,
       "retailEstimated": true,
       "totalShares": 7500000,
+      "summary": null,
+      "status": "tentative"
+    },
+    {
+      "id": "제이앤티지",
+      "name": "제이앤티지",
+      "market": null,
+      "subscriptionStart": "2027-01-13",
+      "subscriptionEnd": "2027-01-14",
+      "refundDate": "2027-01-18",
+      "listingDate": null,
+      "finalPrice": null,
+      "bandLow": 26400,
+      "bandHigh": null,
+      "minQty": null,
+      "brokers": [
+        "대신증권",
+        "NH투자증권"
+      ],
+      "retailShares": 1075000,
+      "retailSharesMax": 1290000,
+      "retailEstimated": true,
+      "totalShares": 4300000,
       "summary": null,
       "status": "tentative"
     },
@@ -316,6 +347,8 @@
         "KB증권"
       ],
       "retailShares": 1000000,
+      "retailSharesMax": 1200000,
+      "retailEstimated": true,
       "totalShares": 4000000,
       "summary": "기초 화학물질 제조업 · 양극재 원료 소재(탄산리튬, MHP 등) 등",
       "status": "tentative"
