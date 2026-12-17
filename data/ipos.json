@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "source": "KIND(한국거래소) 공모기업현황, DART 증권신고서 자동 수집",
   "items": [
     {
@@ -197,20 +197,18 @@
       "subscriptionStart": "2026-12-14",
       "subscriptionEnd": "2026-12-15",
       "refundDate": "2026-12-17",
-      "listingDate": null,
-      "finalPrice": null,
+      "listingDate": "2026-12-24",
+      "finalPrice": 8000,
       "bandLow": 9700,
       "bandHigh": 12200,
       "minQty": 20,
       "brokers": [
         "삼성증권"
       ],
-      "retailShares": 550000,
-      "retailSharesMax": 660000,
-      "retailEstimated": true,
-      "totalShares": 2200000,
+      "retailShares": 440000,
+      "totalShares": 1760000,
       "summary": "기업이 생성형 AI를 도입·운영·확장하도록 돕는 통합 플랫폼 GenOS를 자체 개발해 라이선스와 맞춤형 AI 에이전트 구축·유지보수, GPU 등 하드웨어…",
-      "status": "tentative",
+      "status": "confirmed",
       "instRatio": 65.52
     },
     {
