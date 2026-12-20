@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "source": "KIND(한국거래소) 공모기업현황, DART 증권신고서 자동 수집",
   "items": [
     {
@@ -22,7 +22,7 @@
       "summary": "금융 지원 서비스업 · 기업인수합병",
       "status": "confirmed",
       "instRatio": 1275.8,
-      "subRatio": 253.0,
+      "subRatio": 253,
       "propRatio": 506.49,
       "ratioKind": "final",
       "ratioSource": "38커뮤니케이션"
@@ -48,7 +48,7 @@
       "status": "confirmed",
       "instRatio": 933.57,
       "lockupPct": 1.78,
-      "subRatio": 523.0,
+      "subRatio": 523,
       "propRatio": 1047.25,
       "ratioKind": "final",
       "ratioSource": "38커뮤니케이션"
@@ -132,6 +132,8 @@
         "한국투자증권"
       ],
       "retailShares": 550000,
+      "retailSharesMax": 660000,
+      "retailEstimated": true,
       "totalShares": 2200000,
       "summary": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업 · 발전용 연료전지 인버터, ESS용 PCS, 수전해 정류기",
       "status": "confirmed",
@@ -141,28 +143,6 @@
       "propRatio": 82.0,
       "ratioKind": "final",
       "ratioSource": "38커뮤니케이션"
-    },
-    {
-      "id": "엠디에스코리아",
-      "name": "엠디에스코리아",
-      "market": "KOSDAQ",
-      "subscriptionStart": "2026-12-14",
-      "subscriptionEnd": "2026-12-15",
-      "refundDate": "2026-12-17",
-      "listingDate": "2026-12-23",
-      "finalPrice": 11500,
-      "bandLow": 9500,
-      "bandHigh": 11500,
-      "minQty": null,
-      "brokers": [
-        "미래에셋증권"
-      ],
-      "retailShares": 562500,
-      "totalShares": 2250000,
-      "summary": "기타 식품 제조업 · 샐러드류(샐러드미인), 간편식류, 젤리류(젤리블리), 기타류(소스 등)",
-      "status": "confirmed",
-      "instRatio": 879.92,
-      "lockupPct": 1.07
     },
     {
       "id": "genon",
@@ -180,30 +160,34 @@
         "삼성증권"
       ],
       "retailShares": 440000,
-      "totalShares": 1760000,
+      "totalShares": 2200000,
       "summary": "기업이 생성형 AI를 도입·운영·확장하도록 돕는 통합 플랫폼 GenOS를 자체 개발해 라이선스와 맞춤형 AI 에이전트 구축·유지보수, GPU 등 하드웨어…",
       "status": "confirmed",
       "instRatio": 65.52
     },
     {
-      "id": "피지티",
-      "name": "피지티",
+      "id": "엠디에스코리아",
+      "name": "엠디에스코리아",
       "market": "KOSDAQ",
-      "subscriptionStart": "2026-12-17",
-      "subscriptionEnd": "2026-12-18",
-      "refundDate": "2026-12-22",
-      "listingDate": "2026-12-29",
-      "finalPrice": null,
-      "bandLow": 18000,
-      "bandHigh": 20000,
+      "subscriptionStart": "2026-12-14",
+      "subscriptionEnd": "2026-12-15",
+      "refundDate": "2026-12-17",
+      "listingDate": "2026-12-23",
+      "finalPrice": 11500,
+      "bandLow": 9500,
+      "bandHigh": 11500,
       "minQty": null,
       "brokers": [
-        "한국투자증권"
+        "미래에셋증권"
       ],
-      "retailShares": 350000,
-      "totalShares": 1400000,
-      "summary": "기타 화학제품 제조업 · 이차전지 전해액 소재(LiPF6), 화장품 첨가제(PHC-01 등) 등 정밀화학제품",
-      "status": "tentative"
+      "retailShares": 562500,
+      "retailSharesMax": 675000,
+      "retailEstimated": true,
+      "totalShares": 2250000,
+      "summary": "기타 식품 제조업 · 샐러드류(샐러드미인), 간편식류, 젤리류(젤리블리), 기타류(소스 등)",
+      "status": "confirmed",
+      "instRatio": 879.92,
+      "lockupPct": 1.07
     },
     {
       "id": "비엔케이제4호기업인수목적",
@@ -311,6 +295,8 @@
         "KB증권"
       ],
       "retailShares": 1000000,
+      "retailSharesMax": 1200000,
+      "retailEstimated": true,
       "totalShares": 4000000,
       "summary": "기초 화학물질 제조업 · 양극재 원료 소재(탄산리튬, MHP 등) 등",
       "status": "tentative"
@@ -336,6 +322,28 @@
       "retailEstimated": true,
       "totalShares": 8700000,
       "summary": null,
+      "status": "tentative"
+    },
+    {
+      "id": "피지티",
+      "name": "피지티",
+      "market": "KOSDAQ",
+      "subscriptionStart": "2027-01-26",
+      "subscriptionEnd": "2027-01-27",
+      "refundDate": "2027-01-29",
+      "listingDate": "2026-12-29",
+      "finalPrice": null,
+      "bandLow": 18000,
+      "bandHigh": 20000,
+      "minQty": null,
+      "brokers": [
+        "한국투자증권"
+      ],
+      "retailShares": 350000,
+      "retailSharesMax": 420000,
+      "retailEstimated": true,
+      "totalShares": 1400000,
+      "summary": "기타 화학제품 제조업 · 이차전지 전해액 소재(LiPF6), 화장품 첨가제(PHC-01 등) 등 정밀화학제품",
       "status": "tentative"
     }
   ]
