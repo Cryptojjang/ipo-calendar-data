@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "source": "KIND(한국거래소) 공모기업현황, DART 증권신고서 자동 수집",
   "items": [
     {
@@ -313,6 +313,28 @@
       "retailShares": 1000000,
       "totalShares": 4000000,
       "summary": "기초 화학물질 제조업 · 양극재 원료 소재(탄산리튬, MHP 등) 등",
+      "status": "tentative"
+    },
+    {
+      "id": "비앤비코리아",
+      "name": "비앤비코리아",
+      "market": null,
+      "subscriptionStart": "2027-01-21",
+      "subscriptionEnd": "2027-01-22",
+      "refundDate": "2027-01-26",
+      "listingDate": null,
+      "finalPrice": null,
+      "bandLow": 60000,
+      "bandHigh": null,
+      "minQty": null,
+      "brokers": [
+        "미래에셋증권"
+      ],
+      "retailShares": 513250,
+      "retailSharesMax": 615900,
+      "retailEstimated": true,
+      "totalShares": 2053000,
+      "summary": null,
       "status": "tentative"
     },
     {
