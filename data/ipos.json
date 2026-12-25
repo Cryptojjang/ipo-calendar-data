@@ -1,32 +1,7 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "source": "KIND(한국거래소) 공모기업현황, DART 증권신고서 자동 수집",
   "items": [
-    {
-      "id": "신영해피투모로우제12호기업인수목적",
-      "name": "신영스팩12호",
-      "market": "KOSDAQ",
-      "subscriptionStart": "2026-11-24",
-      "subscriptionEnd": "2026-11-25",
-      "refundDate": "2026-11-27",
-      "listingDate": "2026-12-03",
-      "finalPrice": 2000,
-      "bandLow": 2000,
-      "bandHigh": 2000,
-      "minQty": null,
-      "brokers": [
-        "신영증권"
-      ],
-      "retailShares": 1562500,
-      "totalShares": 6250000,
-      "summary": "금융 지원 서비스업 · 기업인수합병",
-      "status": "confirmed",
-      "instRatio": 1275.8,
-      "subRatio": 253.0,
-      "propRatio": 506.49,
-      "ratioKind": "final",
-      "ratioSource": "38커뮤니케이션"
-    },
     {
       "id": "엔키화이트햇",
       "name": "엔키화이트햇",
